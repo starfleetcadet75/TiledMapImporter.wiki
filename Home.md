@@ -17,7 +17,7 @@ Some important and miscellaneous things to note:
 - [x] Working demo
 - [x] JSON format is fully supported
 - [ ] TMX format is fully supported
-- [ ] Allow margins and offsets to make their adjustments
+- [x] Allow margins and offsets to make their adjustments
 - [ ] Support Objects such as Polylines and Ellipses
 - [ ] Support TSX format (exported tilesets)
 - [ ] Finish writing the documentation
