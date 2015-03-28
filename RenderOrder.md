@@ -8,8 +8,8 @@ Namespace: MapImporter
 >public enum RenderOrder
 
 ###Members
-**Member name    -   Description**
-> `RightDown`  -  The Tiled map should be rendered right and down.
-> `RightUp`  -  The Tiled map should be rendered right and up.
-> `LeftDown`  -  The Tiled map should be rendered left and down.
-> `LeftUp`  -  The Tiled map should be rendered left and up.
+**Member name    -   Description**   
+> `RightDown`  -  The Tiled map should be rendered right and down.   
+> `RightUp`  -  The Tiled map should be rendered right and up.   
+> `LeftDown`  -  The Tiled map should be rendered left and down.   
+> `LeftUp`  -  The Tiled map should be rendered left and up.  
