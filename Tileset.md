@@ -9,7 +9,7 @@ Namespace: MapImporter
 
 ###Public Constructors
 **Name    -   Description**
-> `Tileset()`  -  Constructor for the Tileset class.
+> `Tileset()`  -  Constructor for the Tileset class.    
 > `Tileset(int, string, int, int, int, int)`  -  Constructor for the Tileset class.
 
 ###Public Fields
