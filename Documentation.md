@@ -1,5 +1,5 @@
 ###Class -  Description
-* Data -   Stores the data for each layer. Each layer contains a list of global ids and we store those as a matrix.
+* [Data](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Data) -   Stores the data for each layer. Each layer contains a list of global ids and we store those as a matrix.
 * Ellipse -   Used to mark an object as an ellipse. The regular x, y, width, height attributes are used to determine the size of the ellipse.
 * Image -   An image object that can be used like a tileset.
 * ImageLayer -   A layer consisting of a single image.
