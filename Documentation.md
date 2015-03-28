@@ -1,4 +1,3 @@
-##Documentation   
 ###Class -  Description
 * Data -   Stores the data for each layer. Each layer contains a list of global ids and we store those as a matrix.
 * Ellipse -   Used to mark an object as an ellipse. The regular x, y, width, height attributes are used to determine the size of the ellipse.
