@@ -21,8 +21,10 @@ Namespace: MapImporter
 
 ###Public Methods
 **Name    -   Type  -   Description**
-> `ChangeTileDataAt(int, int, int)`  -  `void`  -    Changes the global id of the given indices to the new value.   
-> `GetTileData(int, int)`  -  `int`  -    Returns the global id of the tile at the specified indices.   
+> `ChangeTileDataAt(int, int, int)`  -  `void`  -    Changes the global id of the given indices to the new value. 
+  
+> `GetTileData(int, int)`  -  `int`  -    Returns the global id of the tile at the specified indices. 
+  
 > `PrintData()`  -  `void`  -    Prints the entire matrix to the console.  
 
 ###Private Methods
