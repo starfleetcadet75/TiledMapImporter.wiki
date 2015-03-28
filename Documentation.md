@@ -28,6 +28,8 @@
 
 > [Tile](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Tile) - An individual tile object.
 
+> [TileLayer](https://github.com/starfleetcadet75/TiledMapImporter/wiki/TileLayer) - A single layer of tiles in the map.
+
 > [TileOffset](https://github.com/starfleetcadet75/TiledMapImporter/wiki/TileOffset) -  This element is used to specify an offset in pixels, to be applied when drawing a tile from the related tileset. When not present, no offset is applied.
 
 > [Tileset](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Tileset) - Tileset object that contains the tiles used in a map.
@@ -41,6 +43,8 @@
 > [LayerData](https://github.com/starfleetcadet75/TiledMapImporter/wiki/LayerData) -   Holds layer specific information for each layer.
 
 ###Enumerations -  Description
+
+> [DrawOrder](https://github.com/starfleetcadet75/TiledMapImporter/wiki/DrawOrder) -   The different draw orders for objects.
 
 > [LayerType](https://github.com/starfleetcadet75/TiledMapImporter/wiki/LayerType) -   The different types of Layers possible in a Tiled map.
 
