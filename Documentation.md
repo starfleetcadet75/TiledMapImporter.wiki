@@ -20,7 +20,7 @@
 
 > Polyline - A polyline object. Similar to the polygon object.
 
-> Properties - Wraps any number of custom properties. Can be used as a child of the map, tile (when part of a tileset), layer, objectgroup and object elements.
+> [Properties](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Properties) - Wraps any number of custom properties. Can be used as a child of the map, tile (when part of a tileset), layer, objectgroup and object elements.
 
 > Terrain - Specific terrains can be created from Tilesets.
 
@@ -30,4 +30,20 @@
 
 > [TileOffset](https://github.com/starfleetcadet75/TiledMapImporter/wiki/TileOffset) -  This element is used to specify an offset in pixels, to be applied when drawing a tile from the related tileset. When not present, no offset is applied.
 
-> Tileset - Tileset object that contains the tiles used in a map.
+> [Tileset](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Tileset) - Tileset object that contains the tiles used in a map.
+
+###Interfaces -  Description
+
+> None
+
+###Structures -  Description
+
+> LayerData -   Holds layer specific information for each layer.
+
+###Enumerations -  Description
+
+> LayerType -   The different types of Layers possible in a Tiled map.
+
+> Orientation -   The different kinds of orientation types that Tiled supports.
+
+> RenderOrder -   The different render orders possible.
