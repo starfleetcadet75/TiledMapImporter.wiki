@@ -1,7 +1,7 @@
 ###Class -  Description
 * [Data](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Data) -   Stores the data for each layer. Each layer contains a list of global ids and we store those as a matrix.
 * Ellipse -   Used to mark an object as an ellipse. The regular x, y, width, height attributes are used to determine the size of the ellipse.
-* Image -   An image object that can be used like a tileset.
+* [Image](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Image) -   An image object that can be used like a tileset.
 * ImageLayer -   A layer consisting of a single image.
 * Importer - The Importer class contains the methods needed to import the Tiled maps.
 * [Map](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Map) - A map object created using the Tiled Map Editor.
