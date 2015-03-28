@@ -13,8 +13,8 @@ Namespace: MapImporter
 
 ###Public Fields
 **Name    -   Type  -    Description**
-> `Index`  -  `int`  -    The Layer's index in the overall layer list.
-> `LayerType`  -  `LayerType`  -    The type of this specific layer.
+> `Index`  -  `int`  -    The Layer's index in the overall layer list.   
+> `LayerType`  -  `LayerType`  -    The type of this specific layer.  
 
 ###Public Properties
 **Name    -   Type  -   Description**
