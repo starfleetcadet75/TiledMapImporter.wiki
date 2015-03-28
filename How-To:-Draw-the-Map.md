@@ -26,7 +26,7 @@ Tiled lets you create different layers of tiles that can be drawn one by one. Th
 - `location` is the screen dimensions as a Rectangle object
 - `startIndex` is the i and j indices of the first tile to be drawn stored as a Vector2 object
 
-Essentially, calling `map.Draw(spriteBatch, graphics.GraphicsDevice.Viewport.Bounds, startIndex)` is the exact same as:
-`map.DrawLayer(spriteBatch, 0, graphics.GraphicsDevice.Viewport.Bounds) //Draw layer 0`  
-`map.DrawLayer(spriteBatch, 1, graphics.GraphicsDevice.Viewport.Bounds) //Draw layer 1`  
-`map.DrawLayer(spriteBatch, 2, graphics.GraphicsDevice.Viewport.Bounds) //Draw layer 2`  
+Essentially, calling `map.Draw(spriteBatch, graphics.GraphicsDevice.Viewport.Bounds, startIndex)` is the exact same as:  
+`map.DrawLayer(spriteBatch, 0, graphics.GraphicsDevice.Viewport.Bounds) //Draw layer 0`   
+`map.DrawLayer(spriteBatch, 1, graphics.GraphicsDevice.Viewport.Bounds) //Draw layer 1`    
+`map.DrawLayer(spriteBatch, 2, graphics.GraphicsDevice.Viewport.Bounds) //Draw layer 2`    
