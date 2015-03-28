@@ -38,12 +38,12 @@
 
 ###Structures -  Description
 
-> LayerData -   Holds layer specific information for each layer.
+> [LayerData](https://github.com/starfleetcadet75/TiledMapImporter/wiki/LayerData) -   Holds layer specific information for each layer.
 
 ###Enumerations -  Description
 
-> LayerType -   The different types of Layers possible in a Tiled map.
+> [LayerType](https://github.com/starfleetcadet75/TiledMapImporter/wiki/LayerType) -   The different types of Layers possible in a Tiled map.
 
-> Orientation -   The different kinds of orientation types that Tiled supports.
+> [Orientation](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Orientation) -   The different kinds of orientation types that Tiled supports.
 
-> RenderOrder -   The different render orders possible.
+> [RenderOrder](https://github.com/starfleetcadet75/TiledMapImporter/wiki/RenderOrder) -   The different render orders possible for drawing the maps.
