@@ -4,7 +4,7 @@
 * Image -   An image object that can be used like a tileset.
 * ImageLayer -   A layer consisting of a single image.
 * Importer - The Importer class contains the methods needed to import the Tiled maps.
-* Map - A map object created using the Tiled Map Editor.
+* [Map](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Map) - A map object created using the Tiled Map Editor.
 * Object - A map object that can be used for multiple custom purposes.
 * ObjectGroup - The object group is in fact a map layer, and is hence called "object layer" in Tiled Qt.
 * Polygon - A polygon object.
