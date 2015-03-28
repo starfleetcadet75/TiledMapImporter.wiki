@@ -106,5 +106,5 @@ Namespace: MapImporter
 > `Draw(SpriteBatch, int, int, int, int, TileLayer)`  -  `void`  -    Performs the actual drawing. Above Draw method tells it what render order to use.
 
 ###See Also
-[How To: Draw the Map](https://github.com/starfleetcadet75/TiledMapImporter/wiki/How-To:-Draw-the-Map)
+[How To: Draw the Map](https://github.com/starfleetcadet75/TiledMapImporter/wiki/How-To:-Draw-the-Map)   
 [How To: Access Map Properties](https://github.com/starfleetcadet75/TiledMapImporter/wiki/How-To:-Access-Map-Properties)
