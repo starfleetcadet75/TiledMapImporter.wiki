@@ -12,6 +12,6 @@
 * Properties - Wraps any number of custom properties. Can be used as a child of the map, tile (when part of a tileset), layer, objectgroup and object elements.
 * Terrain - Specific terrains can be created from Tilesets.
 * TerrainType - This element defines an array of terrain types, which can be referenced from the terrain attribute of the tile element.
-* Tile - An individual tile object.
-* TileOffset -  This element is used to specify an offset in pixels, to be applied when drawing a tile from the related tileset. When not present, no offset is applied.
+* [Tile](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Tile) - An individual tile object.
+* [TileOffset](https://github.com/starfleetcadet75/TiledMapImporter/wiki/TileOffset) -  This element is used to specify an offset in pixels, to be applied when drawing a tile from the related tileset. When not present, no offset is applied.
 * Tileset - Tileset object that contains the tiles used in a map.
