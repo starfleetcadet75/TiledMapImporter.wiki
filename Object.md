@@ -1,10 +1,10 @@
 ##Object Class
 
 While tile layers are very suitable for anything repetitive aligned to the tile grid, sometimes you want to annotate your map with other information, not necessarily aligned to the grid. Hence the objects have their coordinates and size in pixels, but you can still easily align that to the grid when you want to. You generally use objects to add custom information to your tile map, such as spawn points, warps, exits, etc. When the object has a global set, then it is represented by the image of the tile with that global ID. Currently that means width and height are ignored for such objects. The image alignment currently depends on the map orientation. In orthogonal orientation it's aligned to the bottom-left while in isometric it's aligned to the bottom-center.   
-If IsEllipse is true, then the object is an Ellipse.   
-If Polygon is not null, the object is a Polygon. If Polyline is not null, then the object is a Polyline.   
-If Image is not null, the object is an Image.   
-If all of these are null, then the object is a Rectangle.   
+*If IsEllipse is true, then the object is an Ellipse.   
+*If Polygon is not null, the object is a Polygon. If Polyline is not null, then the object is a Polyline.   
+*If Image is not null, the object is an Image.   
+*If all of these are null, then the object is a Rectangle.   
  
 Namespace: MapImporter
 
