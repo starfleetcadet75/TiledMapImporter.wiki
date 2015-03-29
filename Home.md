@@ -10,17 +10,15 @@ Some important and miscellaneous things to note:
 - Do not use commas (,) in any of your custom properties or it might mess up the properties parsing.
 - Hopefully MonoGame will come out with a better way to load images, and in that event the necessary changes will be made.
 
-### The documentation is under construction and should be finished very soon
-
 
 ## To Do List
 - [x] Working demo
 - [x] JSON format is fully supported
 - [ ] TMX format is fully supported
 - [x] Allow margins and offsets to make their adjustments
-- [ ] Support Objects such as Polylines and Ellipses
+- [ ] Support Objects such as Polylines and Ellipses (Note: The classes are there but have no functionality yet)
 - [ ] Support TSX format (exported tilesets)
-- [ ] Finish writing the documentation
+- [x] Finish writing the documentation
 
 ## Useful Links
 - Tiled Map Editor - www.mapeditor.org
