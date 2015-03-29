@@ -24,7 +24,7 @@
 
 > [Terrain](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Terrain) - Specific terrains can be created from Tilesets.
 
-> [TerrainType](https://github.com/starfleetcadet75/TiledMapImporter/wiki/TerrainType) - This element defines an array of terrain types, which can be referenced from the terrain attribute of the tile element.
+> [TerrainTypes](https://github.com/starfleetcadet75/TiledMapImporter/wiki/TerrainTypes) - This element defines an array of terrain types, which can be referenced from the terrain attribute of the tile element.
 
 > [Tile](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Tile) - An individual tile object.
 
