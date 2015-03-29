@@ -14,8 +14,11 @@ Namespace: MapImporter
 ###Public Fields
 **Name    -   Type  -    Description**
 > `Angle`  -  `float`  -    The rotation of the line.   
+
 > `End`  -  `Vector2`  -    The ending point of the line.  
+
 > `Length`  -  `float`  -    The length of the line.   
+
 > `Start`  -  `Vector2`  -    The starting point of the line.  
 
 ###Public Properties
