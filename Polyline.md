@@ -9,7 +9,7 @@ Namespace: MapImporter
 
 ###Public Constructors
 **Name    -   Description**
-> `Polyline()`  -  Constructor for Polyline object.
+> `Polyline()`  -  Constructor for Polyline object.   
 > `Polyline(Point[], Line[], Rectangle)`  -  Constructor for Polyline object.
 
 ###Public Fields
