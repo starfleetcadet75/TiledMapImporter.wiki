@@ -9,8 +9,7 @@ Namespace: MapImporter
 
 ###Public Constructors
 **Name    -   Description**
-> `Line()`  -  Constructor for Line structure.
-> `Line(Vector2, Vector2, float, float)`  -  Constructor for Line structure.
+> None
 
 ###Public Fields
 **Name    -   Type  -    Description**
