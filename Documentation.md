@@ -2,29 +2,29 @@
 
 > [Data](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Data) -   Stores the data for each layer. Each layer contains a list of global ids and we store those as a matrix.
 
-> Ellipse -   Used to mark an object as an ellipse. The regular x, y, width, height attributes are used to determine the size of the ellipse.
+> [Ellipse](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Ellipse) -   Used to mark an object as an ellipse. The regular x, y, width, height attributes are used to determine the size of the ellipse.
 
 > [Image](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Image) -   An image object that can be used like a tileset.
 
-> ImageLayer -   A layer consisting of a single image.
+> [ImageLayer](https://github.com/starfleetcadet75/TiledMapImporter/wiki/ImageLayer) -   A layer consisting of a single image.
 
 > [Importer](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Importer) - The Importer class contains the methods needed to import the Tiled maps.
 
 > [Map](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Map) - A map object created using the Tiled Map Editor.
 
-> Object - A map object that can be used for multiple custom purposes.
+> [Object](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Object) - A map object that can be used for multiple custom purposes.
 
-> ObjectGroup - The object group is in fact a map layer, and is hence called "object layer" in Tiled Qt.
+> [ObjectGroup](https://github.com/starfleetcadet75/TiledMapImporter/wiki/ObjectGroup) - The object group is in fact a map layer, and is hence called "object layer" in Tiled Qt.
 
-> Polygon - A polygon object.
+> [Polygon](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Polygon) - A polygon object.
 
-> Polyline - A polyline object. Similar to the polygon object.
+> [Polyline](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Polyline) - A polyline follows the same placement definition as a polygon object.
 
 > [Properties](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Properties) - Wraps any number of custom properties. Can be used as a child of the map, tile (when part of a tileset), layer, objectgroup and object elements.
 
-> Terrain - Specific terrains can be created from Tilesets.
+> [Terrain](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Terrain) - Specific terrains can be created from Tilesets.
 
-> TerrainType - This element defines an array of terrain types, which can be referenced from the terrain attribute of the tile element.
+> [TerrainType](https://github.com/starfleetcadet75/TiledMapImporter/wiki/TerrainType) - This element defines an array of terrain types, which can be referenced from the terrain attribute of the tile element.
 
 > [Tile](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Tile) - An individual tile object.
 
