@@ -25,6 +25,8 @@ Namespace: MapImporter
 
 > `LayerDataList`  -  `List<LayerData>`  -    The list of every layer regardless of layer type.
 
+> `NextObjectId`  -   `int`    -     The id of the next object in the map.
+
 > `ObjectGroups`  -  `List<ObjectGroup>`  -    List of all object groups in this map.
 
 > `Orientation`  -  `Orientation`  -    Map orientation. This library only supports Orthogonal.
