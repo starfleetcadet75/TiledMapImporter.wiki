@@ -42,6 +42,8 @@
 
 > [LayerData](https://github.com/starfleetcadet75/TiledMapImporter/wiki/LayerData) -   Holds layer specific information for each layer.
 
+> [Line](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Line) -   A line object that is drawn based on specified points.
+
 ###Enumerations -  Description
 
 > [DrawOrder](https://github.com/starfleetcadet75/TiledMapImporter/wiki/DrawOrder) -   The different draw orders for objects.
