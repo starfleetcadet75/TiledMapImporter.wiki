@@ -41,7 +41,9 @@ Namespace: MapImporter
 
 ###Public Methods
 **Name    -   Type  -   Description**
-> None 
+> `Draw(SpriteBatch, Rectangle, Vector2)`  -  `void`  -    Draws all Objects that are part of this ObjectGroup.
+
+> `Draw(SpriteBatch, Rectangle, Vector2, ObjectType)`  -  `void`  -    Draws all Objects of the specified ObjectType that are part of this ObjectGroup.
 
 ###Private Methods
 **Name    -   Type  -   Description**
