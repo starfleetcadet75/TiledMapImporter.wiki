@@ -11,7 +11,7 @@ Namespace: MapImporter
 **Name    -   Description**
 > `ObjectGroup()`  -  Constructor for the ObjectGroup class.
 
-> `ObjectGroup(string, int, int, int, int, int, Color)`  -  Constructor for the ObjectGroup class.
+> `ObjectGroup(string, int, int, int, int, float, Color)`  -  Constructor for the ObjectGroup class.
 
 ###Public Fields
 **Name    -   Type  -    Description**
