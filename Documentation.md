@@ -48,6 +48,8 @@
 
 > [LayerType](https://github.com/starfleetcadet75/TiledMapImporter/wiki/LayerType) -   The different types of Layers possible in a Tiled map.
 
+> [ObjectType](https://github.com/starfleetcadet75/TiledMapImporter/wiki/ObjectType) -    Defines the possible types that an Object can be. Objects have the same properties and ObjectType allows the program determine how to treat them.
+
 > [Orientation](https://github.com/starfleetcadet75/TiledMapImporter/wiki/Orientation) -   The different kinds of orientation types that Tiled supports.
 
 > [RenderOrder](https://github.com/starfleetcadet75/TiledMapImporter/wiki/RenderOrder) -   The different render orders possible for drawing the maps.
