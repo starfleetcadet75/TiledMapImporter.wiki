@@ -10,7 +10,8 @@ Namespace: MapImporter
 ###Public Constructors
 **Name    -   Description**
 >  `TileLayer()`  -    Constructor for TileLayer class.
->  `TileLayer(string, int, int, int, int, int)`  -    Constructor for TileLayer class.
+
+>  `TileLayer(string, int, int, int, int, float)`  -    Constructor for TileLayer class.
 
 ###Public Fields
 **Name    -   Type  -    Description**
@@ -28,7 +29,7 @@ Namespace: MapImporter
 
 > `Height`  -  `int`  -    The height of the layer in tiles. Traditionally required, but as of Tiled Qt always the same as the map width.
 
-> `Opacity`  -  `int`  -    The opacity of the layer as a value from 0 to 1. Defaults to 1.
+> `Opacity`  -  `float`  -    The opacity of the layer as a value from 0 to 1. Defaults to 1.
 
 > `Visible`  -  `bool`  -    Whether the layer is shown (1) or hidden (0). Defaults to 1.
 
