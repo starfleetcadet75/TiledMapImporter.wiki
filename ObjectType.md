@@ -1,6 +1,6 @@
 ##ObjectType Enumeration
 
-Defines the possible types that an Object can be. Objects have the same properties and ObjectType allows the program to determine how to treat them.
+Defines the possible types that an Object can be. Objects have the same properties and ObjectType allows the program determine how to treat them.
 
 Namespace: MapImporter
 
