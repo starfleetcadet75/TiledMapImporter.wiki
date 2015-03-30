@@ -23,7 +23,7 @@ Namespace: MapImporter
 
 > `Name`  -  `string`  -    The name of the image layer.
 
-> `Opacity`  -  `int`  -    The opacity of the layer as a value from 0 to 1. Defaults to 1.
+> `Opacity`  -  `float`  -    The opacity of the layer as a value from 0 to 1. Defaults to 1.
 
 > `Props`  -  `Properties`  -    Custom properties for the image layer.
 
