@@ -1,10 +1,12 @@
 ##Object Class
 
 While tile layers are very suitable for anything repetitive aligned to the tile grid, sometimes you want to annotate your map with other information, not necessarily aligned to the grid. Hence the objects have their coordinates and size in pixels, but you can still easily align that to the grid when you want to. You generally use objects to add custom information to your tile map, such as spawn points, warps, exits, etc. When the object has a global set, then it is represented by the image of the tile with that global ID. Currently that means width and height are ignored for such objects. The image alignment currently depends on the map orientation. In orthogonal orientation it's aligned to the bottom-left while in isometric it's aligned to the bottom-center.   
-*If IsEllipse is true, then the object is an Ellipse.   
-*If Polygon is not null, the object is a Polygon. If Polyline is not null, then the object is a Polyline.   
-*If Image is not null, the object is an Image.   
-*If all of these are null, then the object is a Rectangle.   
+The ObjectType enumeration is used to identify the type of the object. All objects have the same properties. An Ellipse has an X property as does a Rectangle. What makes these objects different inside the JSON file are the following:    
+* If the object is an Ellipse, it has a property called `IsEllipse` which will always be true.   
+* If the object is a Polygon, it will have a key called Polygon with the points stored inside it.   
+* If the object is a Polyline, it will have a key called Polyline with the points stored inside it.   
+* If the object is an Image, it will have a key called Image with the data stored inside it.   
+* If the object is a Rectangle, it will have none of the above properties and they will all equal `NULL`.   
  
 Namespace: MapImporter
 
@@ -25,7 +27,6 @@ Namespace: MapImporter
 
 ###Public Properties
 **Name    -   Type  -   Description**
-> `IsEllipse`  -  `bool`  -    Used to mark an object as an ellipse. The regular x, y, width, height attributes are used to determine the size of the ellipse.
 
 > `Gid`  -  `int`  -    A reference to a tile (optional).
 
@@ -36,6 +37,8 @@ Namespace: MapImporter
 > `Image`  -  `Image`  -    An image object.
 
 > `Name`  -  `string`  -    The name of the object. An arbitrary string.
+
+> `ObjType`  -  `ObjectType`  -    Identifies the type of the object.
 
 > `Polygon`  -  `Polygon`  -    A polygon object.
 
