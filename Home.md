@@ -12,15 +12,23 @@ Some important and miscellaneous things to note:
 - Do not use commas (,) in any of your custom properties or it might mess up the properties parsing.
 - Hopefully MonoGame will come out with a better way to load images, and in that event the necessary changes will be made.
 
+##Release Notes
+Most current release is v1.1.0.      
+v1.2.0 will feature full support for using Objects.   
+v1.3.0 will feature full support for using Terrain and TerrainTypes.    
+v1.4.0 will feature full support for ImageLayers.    
+v2.0.0 will feature full support for Tiled-made maps.    
 
 ## To Do List
 - [x] Working demo
 - [x] JSON format is fully supported
-- [ ] TMX format is fully supported
 - [x] Allow margins and offsets to make their adjustments
-- [ ] Support Objects such as Polylines and Ellipses (Note: The classes are there but have no functionality yet)
-- [ ] Support TSX format (exported tilesets)
 - [x] Finish writing the documentation
+- [>] Support Objects such as Polylines and Ellipses (Note: The classes are there but have no functionality yet)
+- [ ] Support using Terrains and Terrain types
+- [ ] Support using ImageLayers
+- [ ] Support TSX format (exported tilesets)
+- [ ] TMX format is fully supported
 
 ## Useful Links
 - Tiled Map Editor - www.mapeditor.org
