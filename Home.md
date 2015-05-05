@@ -12,6 +12,9 @@ Some important and miscellaneous things to note:
 - Do not use commas (,) in any of your custom properties or it might mess up the properties parsing.
 - Hopefully MonoGame will come out with a better way to load images, and in that event the necessary changes will be made.
 
+##Contributing
+Feel free to send suggestions that you have for new features.
+
 ##Release Notes
 Most current release is v1.1.0.      
 v1.2.0 will feature full support for using Objects.   
