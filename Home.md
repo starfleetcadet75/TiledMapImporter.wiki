@@ -27,7 +27,6 @@ v2.0.0 will feature full support for Tiled-made maps.
 - [>] Support Objects such as Polylines and Ellipses (Note: The classes are there but have no functionality yet)
 - [ ] Support using Terrains and Terrain types
 - [ ] Support using ImageLayers
-- [ ] Support TSX format (exported tilesets)
 - [ ] TMX format is fully supported
 
 ## Useful Links
