@@ -1,7 +1,4 @@
-Welcome to the TiledMapImporter wiki! You'll find here a complete documentation of how to use the importer for your projects.
-I also plan to add some tutorials that do not only show how to use this library, but also demonstrate the Tiled editor itself.
-
-###Go to the Documentation page for the full overview
+Welcome to the TiledMapImporter wiki! The documentation and tutorials have been moved to the project site at [starfleetcadet75.github.io/TiledMapImporter/](starfleetcadet75.github.io/TiledMapImporter/).
 
 Some important and miscellaneous things to note:
 - If you download the entire project and run it in Visual Studio, there are two demo maps, one in JSON and one in TMX.
